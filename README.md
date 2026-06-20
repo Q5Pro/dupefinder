@@ -63,3 +63,8 @@ python3 dupefinder.py /yol/klasor --min-size 10240
 ## Lisans
 
 MIT
+
+
+---
+
+> Made in [discord.gg/codeshare](https://discord.gg/codeshare) · [astra-dev.com.tr](https://astra-dev.com.tr)
